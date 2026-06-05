@@ -1,0 +1,6 @@
+{
+  "name": "Agentic RAG with RBAC",
+  "description": "An enterprise-grade, high-throughput multi-agent RAG system featuring row-level RBAC filtering, intelligent query routing, context relevance evaluation, self-correcting retrieval loops, and detailed token/latency/cost tracking analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
